@@ -4,9 +4,8 @@ from custom_llm import Nugen
 
 
 Settings.llm = Nugen(
-    model_name="your-model-name",
-    base_url="your-base-url", 
-    api_key="your-api-key"
+    model_name="nugen-flash-instruct",
+   
 )
 
 # define embed model

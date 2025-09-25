@@ -58,7 +58,7 @@ class Nugen(CustomLLM):
         
         try:
             response = requests.post(
-                f"{self.base_url}/chat/completions",
+                f"{self.base_url}/api/v3/chat/completions",
                 headers=headers,
                 json=data,
                 timeout=30
@@ -90,7 +90,7 @@ class Nugen(CustomLLM):
         
         try:
             response = requests.post(
-                f"{self.base_url}/chat/completions",
+                f"{self.base_url}/api/v3/chat/completions",
                 headers=headers,
                 json=data,
                 stream=True,
